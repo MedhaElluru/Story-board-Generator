@@ -1,6 +1,6 @@
 streamlit
 runwayml
-opencv-python
+opencv-python-headless
 moviepy==2.2.1
 python-dotenv
 requests
